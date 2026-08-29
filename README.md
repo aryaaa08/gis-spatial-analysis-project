@@ -44,15 +44,6 @@ A spatial accessibility analysis was conducted around the **Rajgir (Pant) Wildli
 ├── gis-assignment.pdf
 └── README.md
 
----
-
-# 👩‍💻 Author
-
-**Anjali Arya**
-
-**B.S. in Analytics and Sustainability Studies**
-
----
 
 <div align="center">
 
