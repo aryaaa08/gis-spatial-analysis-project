@@ -43,10 +43,3 @@ A spatial accessibility analysis was conducted around the **Rajgir (Pant) Wildli
 ```text
 ├── gis-assignment.pdf
 └── README.md
-
-
-<div align="center">
-
-### ⭐ If you found this project interesting, consider giving the repository a star.
-
-</div>
